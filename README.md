@@ -1,4 +1,4 @@
-# Tabletop Expansion
+# Polybench
 
 The concept of this application is to be the last tabletop companion you will ever need. Starting with D&D
 
